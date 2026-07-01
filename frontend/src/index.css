@@ -99,10 +99,47 @@ body {
 }
 
 /* ── Floating label inputs ────────────────────────────── */
+.floating-label-input {
+  position: relative;
+}
+
+.floating-label-input label {
+  position: absolute;
+  left: 3rem; /* aligns with pl-12 */
+  top: 50%;
+  transform: translateY(-50%);
+  transform-origin: left top;
+  color: #adaaad;
+  font-size: 0.95rem;
+  pointer-events: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  background: transparent;
+  padding: 0;
+  margin-left: 0;
+  line-height: 1;
+}
+
+/* Float up on focus or when the field has a value */
 .floating-label-input input:focus + label,
 .floating-label-input input:not(:placeholder-shown) + label {
-  transform: translateY(-1.5rem) scale(0.85);
+  top: 0.6rem;
+  transform: translateY(0) scale(0.78);
   color: #85adff;
+  background: transparent;
+}
+
+/* Also handle browser autofill (Chrome/Edge saved credentials) */
+.floating-label-input input:-webkit-autofill + label {
+  top: 0.6rem;
+  transform: translateY(0) scale(0.78);
+  color: #85adff;
+  background: transparent;
+}
+
+/* Extra top padding on the input so text doesn't overlap the floated label */
+.floating-label-input input {
+  padding-top: 1.75rem !important;
+  padding-bottom: 0.5rem !important;
 }
 
 /* ── Toastify z-index ─────────────────────────────────── */

@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AlgoArena
+
+A competitive coding platform where you can challenge your friends to solve Codeforces problems in real-time. Track progress, improve skills, and compete head-to-head!
+
+## Tech Stack
+
+- **Frontend**: React + Vite + Tailwind CSS
+- **Backend**: Express + Prisma + Socket.IO
+- **Database**: MongoDB Atlas
+- **Auth**: JWT-based authentication
+
+## Project Structure
+
+```
+algoarena/
+├── frontend/          # React + Vite frontend
+│   ├── src/
+│   │   ├── pages/     # Route pages
+│   │   ├── components/# Reusable components
+│   │   └── lib/       # Context & utilities
+│   └── ...
+├── backend/           # Express backend
+│   ├── src/
+│   │   ├── routes/    # API routes
+│   │   ├── middleware/ # Auth middleware
+│   │   └── lib/       # Prisma & Socket.IO
+│   └── ...
+└── ...
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Node.js (v18+)
+- MongoDB Atlas account
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Setup
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/algoarena.git
+   cd algoarena
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Backend setup**
+   ```bash
+   cd backend
+   cp .env.example .env
+   # Fill in your MongoDB URL and JWT secret in .env
+   npm install
+   npx prisma generate
+   npm run dev
+   ```
 
-## Learn More
+3. **Frontend setup** (in a new terminal)
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- 🔥 **Real-time battles** — Compete head-to-head with Socket.IO
+- 🏆 **Codeforces integration** — Problems sourced from Codeforces
+- 📊 **Live progress tracking** — See who's solving what in real-time
+- 🔐 **Secure auth** — JWT-based authentication with bcrypt
+- 🎨 **Cyberpunk UI** — Modern dark theme with glassmorphism
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT

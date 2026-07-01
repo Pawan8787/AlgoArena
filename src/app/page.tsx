@@ -5,7 +5,7 @@ export default function Home() {
     <div className="min-h-screen flex flex-col">
       <header className="bg-white dark:bg-gray-800 shadow">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-bold text-gray-900 dark:text-white">CodeBattle</h1>
+          <h1 className="text-xl font-bold text-gray-900 dark:text-white">AlgoArena</h1>
           
           <div className="flex items-center space-x-4">
             <Link
@@ -33,7 +33,7 @@ export default function Home() {
                 Challenge Your Coding Skills with Friends
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mb-8">
-                CodeBattle allows you to compete with friends on Codeforces problems in real-time. 
+                AlgoArena allows you to compete with friends on Codeforces problems in real-time. 
                 Track your progress, improve your skills, and have fun!
               </p>
               <div className="flex justify-center space-x-4">
@@ -58,7 +58,7 @@ export default function Home() {
         <section id="how-it-works" className="py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-center text-gray-900 dark:text-white mb-12">
-              How CodeBattle Works
+              How AlgoArena Works
             </h2>
             
             <div className="grid md:grid-cols-3 gap-8">
@@ -189,7 +189,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
-              <h2 className="text-xl font-bold text-gray-900 dark:text-white">CodeBattle</h2>
+              <h2 className="text-xl font-bold text-gray-900 dark:text-white">AlgoArena</h2>
               <p className="text-gray-600 dark:text-gray-400">Compete. Code. Conquer.</p>
             </div>
             <div className="flex space-x-6">
@@ -208,7 +208,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mt-8 text-center text-gray-500 dark:text-gray-400 text-sm">
-            &copy; {new Date().getFullYear()} CodeBattle. All rights reserved.
+            &copy; {new Date().getFullYear()} AlgoArena. All rights reserved.
           </div>
         </div>
       </footer>

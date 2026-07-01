@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CodeBattle | Compete with Friends on Codeforces Problems",
+  title: "AlgoArena | Compete with Friends on Codeforces Problems",
   description: "Challenge your friends to solve Codeforces problems in real-time. Track progress, improve skills, and have fun with competitive coding!",
 };
 

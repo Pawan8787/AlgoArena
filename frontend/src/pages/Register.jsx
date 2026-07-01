@@ -98,7 +98,7 @@ export default function Register() {
                   className="block w-full pl-12 pr-4 py-4 bg-black border-none rounded-2xl text-[#f9f5f8] focus:ring-1 focus:ring-[#85adff] placeholder-transparent transition-all"
                   placeholder=" "
                 />
-                <label htmlFor="codeforcesHandle" className="absolute left-12 top-4 text-[#adaaad] transition-all pointer-events-none">Codeforces Handle</label>
+                <label htmlFor="codeforcesHandle">Codeforces Handle</label>
               </div>
 
               {/* Email */}
@@ -112,7 +112,7 @@ export default function Register() {
                   className="block w-full pl-12 pr-4 py-4 bg-black border-none rounded-2xl text-[#f9f5f8] focus:ring-1 focus:ring-[#85adff] placeholder-transparent transition-all"
                   placeholder=" "
                 />
-                <label htmlFor="email" className="absolute left-12 top-4 text-[#adaaad] transition-all pointer-events-none">Email Address</label>
+                <label htmlFor="email">Email Address</label>
               </div>
 
               {/* Password */}
@@ -126,7 +126,7 @@ export default function Register() {
                   className="block w-full pl-12 pr-12 py-4 bg-black border-none rounded-2xl text-[#f9f5f8] focus:ring-1 focus:ring-[#85adff] placeholder-transparent transition-all"
                   placeholder=" "
                 />
-                <label htmlFor="password" className="absolute left-12 top-4 text-[#adaaad] transition-all pointer-events-none">Password</label>
+                <label htmlFor="password">Password</label>
                 <div className="absolute inset-y-0 right-0 pr-4 flex items-center">
                   <span
                     className="material-symbols-outlined text-[#767577] cursor-pointer hover:text-[#f9f5f8]"

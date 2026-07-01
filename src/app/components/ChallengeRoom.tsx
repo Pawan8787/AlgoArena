@@ -277,7 +277,7 @@ export default function ChallengeRoom({
       <div className="bg-blue-600 dark:bg-blue-800 p-4 text-white">
         <div className="flex justify-between items-center">
           <div className="flex items-center space-x-2">
-            <h2 className="text-xl font-bold">CodeBattle - Challenge Room</h2>
+            <h2 className="text-xl font-bold">AlgoArena - Challenge Room</h2>
             <button 
               onClick={handleCopyCode}
               className="flex items-center space-x-1 bg-blue-700 hover:bg-blue-800 px-2 py-1 rounded text-sm"
